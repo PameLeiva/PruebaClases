@@ -18,5 +18,6 @@ public class Main {
         winPrincipal.setLocationRelativeTo(null);
         winPrincipal.setVisible(true);
     }
+ 
     
 }
